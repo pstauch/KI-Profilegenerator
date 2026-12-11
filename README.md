@@ -9,7 +9,16 @@ KuehlofenPosition, Platte, QuerachseEndPos, Querband) 35 Ausgaben (YP0 … Speed
 - Zeile 2: Rolle (`input1`…`input10`, `output1`…`output35`)
 - ab Zeile 3: Daten
 
-## Benutzung
+## Bedienoberfläche (empfohlen)
+Windows: Doppelklick auf **`start.bat`** – installiert beim ersten Mal die Pakete und öffnet die Oberfläche im Browser.
+Alternativ: `pip install -r requirements.txt` und dann `streamlit run app.py`.
+
+Reiter:
+- **Einzelberechnung** – 10 Eingaben eintippen, die 35 Ausgaben erscheinen sofort; Export als Excel.
+- **Mehrere aus Excel** – Datei mit Eingabespalten hochladen, Ergebnisse ansehen und herunterladen.
+- **Training** – (neue) Trainingstabelle hochladen und das Netz neu trainieren, inkl. Genauigkeitsprüfung.
+
+## Benutzung über die Kommandozeile
 ```bash
 pip install -r requirements.txt
 python train.py data/KI_Tabelle.xlsx      # trainiert, zeigt Leave-One-Out-Fehler, speichert model.joblib
